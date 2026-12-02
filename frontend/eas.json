@@ -1,7 +1,22 @@
 {
-  "cli": {"version": ">= 16.0.0", "appVersionSource": "remote"},
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
   "build": {
-    "preview": {"distribution": "internal", "android": {"buildType": "apk"}},
-    "production": {"android": {"buildType": "app-bundle"}}
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://emogo-app.onrender.com"
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      }
+    }
   }
 }
