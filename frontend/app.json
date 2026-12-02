@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "EmoGo",
+    "slug": "emogo-experience-sampling",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "emogo",
+    "newArchEnabled": true,
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      ["expo-camera", {"cameraPermission": "EmoGo uses the camera only when you choose to record a one-second vlog.", "microphonePermission": "EmoGo can record sound with a vlog when you choose to record.", "recordAudioAndroid": false}],
+      ["expo-location", {"locationWhenInUsePermission": "EmoGo stores your GPS position only when you choose to submit a location record.", "locationAlwaysAndWhenInUsePermission": "Optional: permit background GPS sampling while you explicitly enable tracking.", "isAndroidBackgroundLocationEnabled": true, "isAndroidForegroundServiceEnabled": true}],
+      "expo-notifications"
+    ],
+    "android": {
+      "package": "com.justicemine.emogo",
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "ACCESS_BACKGROUND_LOCATION", "FOREGROUND_SERVICE", "FOREGROUND_SERVICE_LOCATION", "POST_NOTIFICATIONS"]
+    },
+    "extra": {"router": {"origin": false}}
+  }
+}
